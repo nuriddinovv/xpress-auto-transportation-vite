@@ -1,4 +1,4 @@
-import { phoneIcon } from "../../public/images";
+import { phoneIcon } from "../images";
 
 export default function CallBackForm() {
   return (
@@ -15,7 +15,10 @@ export default function CallBackForm() {
           </div>
           <div className="flex items-center justify-between md:block ">
             <p className="font-semibold text-base text-[#244567]">Contact Us</p>
-            <a href="tel:+9295665040" className="font-bold text-base md:text-xl text-[#212525] flex items-center gap-2">
+            <a
+              href="tel:+9295665040"
+              className="font-bold text-base md:text-xl text-[#212525] flex items-center gap-2"
+            >
               <img src={phoneIcon} width={24} height={24} /> (929) 566-5040
             </a>
           </div>
@@ -53,7 +56,11 @@ export default function CallBackForm() {
             </button>
             <div className="flex gap-2">
               <input type="checkbox" name="privacy-policy" />
-              <label typeof="button" htmlFor="privacy-policy" className="font-medium text-sm text-[#606266] ">
+              <label
+                typeof="button"
+                htmlFor="privacy-policy"
+                className="font-medium text-sm text-[#606266] "
+              >
                 By checking this box, I concent to receive text messages related
                 to vehicle shipment from Xpress Auto Transportation Inc. You can
                 reply "STOP" at anytime to opt out. Message and data rated may

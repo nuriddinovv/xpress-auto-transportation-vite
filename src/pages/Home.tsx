@@ -1,21 +1,21 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import QuoteCalculator from "../components/QuoteCalculator";
-import StatsComponent from "../components/StatsComponent";
+import QuoteCalculator from "../components/quote-calculator";
+import StatsComponent from "../components/stats-component";
 import {
   cobaltKey,
   homeAboutSect,
   homeBg,
   truckAndSafe,
   twoHand,
-} from "../../public/images";
+} from "../images";
 import {
   faTruckFast,
   faFaceSmile,
   faHashtag,
   faStar,
 } from "@fortawesome/free-solid-svg-icons";
-import ServiceHighlightsCard from "../components/ServiceHighlightsCard";
-import CallBackForm from "../components/CallBackForm";
+import ServiceHighlightsCard from "../components/service-highlights-card";
+import CallBackForm from "../components/call-back-form";
 
 import { Marquee, withSuspense } from "../lazyLoadPackages";
 
@@ -34,10 +34,10 @@ export default function Home() {
       <div
         style={{
           backgroundImage: `linear-gradient(to bottom, rgba(22,21,23,1), rgba(22,21,23,0.74), rgba(22,21,23,0)), url(${homeBg})`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          width: '100%',
-          minHeight: '800px',
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          width: "100%",
+          minHeight: "800px",
         }}
       >
         <div className="container py-[32px] md:py-[68px]">
@@ -46,7 +46,12 @@ export default function Home() {
               Reliable Door-to-Door Auto Transport & Car Shipping Services
             </p>
             <p className="font-[500] md:text-lg text-wrap text-white/65 text-center">
-              <span className="text-main">Xpress Auto Transportation</span>: Your reliable solution for secure and efficient vehicle shipping nationwide. We offer hassle-free transportation services for cars, motorcycles, and SUVs, ensuring timely delivery and peace of mind. Contact us now to experience our top-quality service and competitive pricing.
+              <span className="text-main">Xpress Auto Transportation</span>:
+              Your reliable solution for secure and efficient vehicle shipping
+              nationwide. We offer hassle-free transportation services for cars,
+              motorcycles, and SUVs, ensuring timely delivery and peace of mind.
+              Contact us now to experience our top-quality service and
+              competitive pricing.
             </p>
           </div>
 
@@ -63,7 +68,6 @@ export default function Home() {
               backgroundImage: `url(${homeAboutSect})`,
               backgroundSize: "cover",
               width: "100%",
-
             }}
             className="col-span-12 bg-right-top  lg:col-span-8 rounded-2xl py-5 px-6 min-h-[215px] grid md:grid-cols-2"
           >
@@ -114,15 +118,18 @@ export default function Home() {
           <div
             style={{
               backgroundImage: `url(${twoHand})`,
-              backgroundRepeat: 'no-repeat',
-              backgroundPosition: 'right',
-              height: '100%',
+              backgroundRepeat: "no-repeat",
+              backgroundPosition: "right",
+              height: "100%",
             }}
             className="col-span-12 sm:col-span-6 lg:col-span-4 rounded-2xl py-5 px-6 min-h-[215px] bg-[#090F14]"
           >
-            <p className="mb-2 font-bold text-white text-2xl">Customer-Centric Service</p>
+            <p className="mb-2 font-bold text-white text-2xl">
+              Customer-Centric Service
+            </p>
             <p className="text-sm text-white w-3/4">
-              We take pride in our transparent and customer-focused approach, offering competitive pricing and open communication.
+              We take pride in our transparent and customer-focused approach,
+              offering competitive pricing and open communication.
             </p>
           </div>
         </div>
@@ -135,20 +142,38 @@ export default function Home() {
               key={i}
               count={item.count}
               headerTitle={item.title}
-              headerIcon={<FontAwesomeIcon className="text-second" icon={item.icon} />}  // <-- IconDefinition berildi
+              headerIcon={
+                <FontAwesomeIcon className="text-second" icon={item.icon} />
+              } // <-- IconDefinition berildi
             />
           ))}
         </div>
       </div>
       {/* section 4 */}
       <div className="py-12">
-        <p className="text-center text-mainDark font-bold text-2xl md:text-4xl">Why Choose Xpress Auto Transportation?</p>
-        <MarqueeLazy speed={30} pauseOnHover gradient={true} gradientWidth={50} autoFill className="mt-9">
+        <p className="text-center text-mainDark font-bold text-2xl md:text-4xl">
+          Why Choose Xpress Auto Transportation?
+        </p>
+        <MarqueeLazy
+          speed={30}
+          pauseOnHover
+          gradient={true}
+          gradientWidth={50}
+          autoFill
+          className="mt-9"
+        >
           <ServiceHighlightsCard />
           <ServiceHighlightsCard />
           <ServiceHighlightsCard />
         </MarqueeLazy>
-        <MarqueeLazy speed={30} pauseOnHover gradient={true} gradientWidth={50} direction="right" className="mt-9">
+        <MarqueeLazy
+          speed={30}
+          pauseOnHover
+          gradient={true}
+          gradientWidth={50}
+          direction="right"
+          className="mt-9"
+        >
           <ServiceHighlightsCard />
           <ServiceHighlightsCard />
           <ServiceHighlightsCard />
