@@ -18,6 +18,7 @@ import ServiceHighlightsCard from "../components/service-highlights-card";
 import CallBackForm from "../components/call-back-form";
 
 import { Marquee, withSuspense } from "../lazyLoadPackages";
+import { Demo } from "../components/acordion/demo";
 
 const MarqueeLazy = withSuspense(Marquee, null);
 
@@ -184,9 +185,16 @@ export default function Home() {
           <ServiceHighlightsCard />
         </MarqueeLazy>
       </div>
-      <div className="">
+      <div>
+        <CallBackForm />
+      </div>
+      {/* Acordion section */}
+      <div className="mt-5">
+        <h1 className="font-bold text-3xl text-[#212525] text-center">
+          FREQUENTLY ASKED QUESTIONS
+        </h1>
         <div>
-          <CallBackForm />
+          <Demo />
         </div>
       </div>
     </>

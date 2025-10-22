@@ -4,12 +4,17 @@ import { BrowserRouter } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import App from "./App";
 import "./index.css";
+import "@mantine/core/styles.css";
 
+import { MantineProvider } from "@mantine/core";
 // SSR bilan: StrictMode ishlatmaymiz (hydration mismatch xavfi kamayadi)
 const app = (
   <HelmetProvider>
     <BrowserRouter>
-      <App />
+      <MantineProvider>
+        <App />
+      </MantineProvider>
+      ;
     </BrowserRouter>
   </HelmetProvider>
 );

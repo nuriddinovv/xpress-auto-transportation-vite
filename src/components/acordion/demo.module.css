@@ -1,0 +1,21 @@
+.chevron {
+  &[data-rotate] {
+    transform: rotate(45deg);
+  }
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+}
+
+.description {
+  color: black;
+}
+
+.value {
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  margin: auto;
+}
